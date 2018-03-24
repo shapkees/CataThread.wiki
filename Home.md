@@ -4,12 +4,14 @@
 
 #### Где скачать?
 Качаем последнюю ссылку [здесь](http://dev.narc.ro/cataclysm/jenkins-latest/) 
+
 Есть и другие ненужные сборки:
 **Curses/console** - не поддерживают графику и звуки, *медленнее* работают.
 **Стабильные релизы** - в них вы не натолкнётесь на фатальные баги, но при этом они представляют из себя говно мамонта без множества фич экспериментальных релизов.
-Рекомендую использовать [Лаунчер](https://github.com/remyroy/CDDA-Game-Launcher/releases). Сам скачает последний билд, сделает бекап версии, накатит музон моды и тд. Очень удобно.
-Версия под [Android](https://play.google.com/store/apps/details?id=com.MichaelDavies.CataclysmDDA&hl=ru)
-Версия под [iOS](https://itunes.apple.com/us/app/cataclysm-dark-days-ahead/id1017236109?mt=8)
+
+Рекомендую использовать [Лаунчер](https://github.com/remyroy/CDDA-Game-Launcher/releases). Сам скачает последний билд, сделает бекап версии, накатит музон моды и т.д.
+
+Отдельные версии для мобильных устройств:[Android](https://play.google.com/store/apps/details?id=com.MichaelDavies.CataclysmDDA&hl=ru), [iOS](https://itunes.apple.com/us/app/cataclysm-dark-days-ahead/id1017236109?mt=8).
 
 #### А русек есть?
 Есть, вшит в игру. Изначально игра на том же языке, что и система. Можно изменить в настройках.
