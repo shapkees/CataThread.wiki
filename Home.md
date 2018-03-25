@@ -38,8 +38,8 @@
 Качаем шрифт [отсюда](https://yadi.sk/d/pCaRlyhl3SyWoX) рекомендуемый шрифт или [этот](http://files.ax86.net/terminus-ttf/files/4.39/) шрифт и кидаем его в папку `data/font`.
 <details> 
   <summary>Если не помогло, читаем </summary>
-   <p> открываем файл fonts.json в папке config, которая появится после первого запуска и заменяем весь текст на следующий:
-{
+   <p> Oткрываем файл fonts.json в папке config, которая появится после первого запуска и заменяем весь текст на следующий:
+```{
 "fontblending" : false,
 "fontwidth" : 8,
 "fontheight" : 16,
@@ -53,7 +53,7 @@
 "overmap_fontheight" : 16,
 "overmap_fontsize" : 16,
 "overmap_typeface" : "TerminusTTF-4.39"
-}</p> 
+}```</p> 
 </details>
 
 #### А можно поставить другой шрифт? 
