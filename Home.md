@@ -39,7 +39,7 @@
 <details> 
   <summary>Если не помогло, читаем </summary>
    <p> Oткрываем файл fonts.json в папке config, которая появится после первого запуска и заменяем весь текст на следующий:
-```
+---
 {
 "fontblending" : false,
 "fontwidth" : 8,
@@ -55,7 +55,7 @@
 "overmap_fontsize" : 16,
 "overmap_typeface" : "TerminusTTF-4.39"
 }
-```</p> 
+--- </p> 
 </details>
 
 #### А можно поставить другой шрифт? 
