@@ -35,7 +35,26 @@
 Есть, вшит в игру. Изначально игра на том же языке, что и система. Можно изменить в настройках.
 
 #### А у меня вместо букв квадраты/ничего нет.
-Качаем шрифт [отсюда](https://yadi.sk/d/pCaRlyhl3SyWoX) рекомендуемый шрифт или [этот](http://files.ax86.net/terminus-ttf/files/4.39/) шрифт и кидаем его в папку `data/font`. Если не помогло, [читаем](https://pastebin.com/qM8arDJ6)
+Качаем шрифт [отсюда](https://yadi.sk/d/pCaRlyhl3SyWoX) рекомендуемый шрифт или [этот](http://files.ax86.net/terminus-ttf/files/4.39/) шрифт и кидаем его в папку `data/font`.
+<details> 
+  <summary>Если не помогло, читаем </summary>
+   <p> открываем файл fonts.json в папке config, которая появится после первого запуска и заменяем весь текст на следующий:
+{
+"fontblending" : false,
+"fontwidth" : 8,
+"fontheight" : 16,
+"fontsize" : 16,
+"typeface" : "TerminusTTF-4.39",
+"map_fontwidth" : 8,
+"map_fontheight" : 16,
+"map_fontsize" : 16,
+"map_typeface" : "TerminusTTF-4.39",
+"overmap_fontwidth" : 8,
+"overmap_fontheight" : 16,
+"overmap_fontsize" : 16,
+"overmap_typeface" : "TerminusTTF-4.39"
+}</p> 
+</details>
 
 #### А можно поставить другой шрифт? 
 
