@@ -10,7 +10,7 @@
 * [Гитхаб](https://github.com/CleverRaven/Cataclysm-DDA) катаклизма, баги и предложения следует писать в [Issues](https://github.com/CleverRaven/Cataclysm-DDA/issues)
 * [Чейнджлоги](http://ci.narc.ro/job/Cataclysm-Matrix/changes) на английском
 * [Онлайн каталог всех вещей в кате](http://cdda-trunk.estilofusion.com/)
-* [Лор по игре на русском (спойлеры)](https://github.com/shapkees/CataThread/wiki/%D0%9B%D0%BE%D1%80-%D0%B8%D0%B3%D1%80%D1%8B)
+* [Лор по игре на русском (спойлеры)](https://github.com/shapkees/CataThread/wiki/3.-%D0%9B%D0%BE%D1%80-%D0%B8%D0%B3%D1%80%D1%8B)
 * [Тема на офф форуме, с ссылками на все более или менее поддерживаемые моды](https://discourse.cataclysmdda.org/c/game-talk/the-lab)
 
 # Ссылки треда:
