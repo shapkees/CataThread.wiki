@@ -8,7 +8,7 @@
 * [Английская вики](http://cddawiki.chezzo.com/cdda_wiki/index.php?title=Main_Page)
 * [Списки предметов](http://cdda-trunk.chezzo.com/) и их описания,рецепты крафта (англ.)
 * [Гитхаб](https://github.com/CleverRaven/Cataclysm-DDA) катаклизма, баги и предложения следует писать в [Issues](https://github.com/CleverRaven/Cataclysm-DDA/issues)
-* [Чейнджлоги на английском] http://ci.narc.ro/job/Cataclysm-Matrix/changes
+* [Чейнджлоги](http://ci.narc.ro/job/Cataclysm-Matrix/changes) на английском
 * [Онлайн каталог всех вещей в кате](http://cdda-trunk.estilofusion.com/)
 * [Лор по игре на русском (спойлеры)](http://pastebin.com/wimYpevh)
 * [Тема на офф форуме, с ссылками на все более или менее поддерживаемые моды](https://discourse.cataclysmdda.org/c/game-talk/the-lab)
