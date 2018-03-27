@@ -84,7 +84,4 @@
 Есть [несколько](https://github.com/shapkees/CataThread/wiki/%D0%A2%D0%B0%D0%B9%D0%BB%D1%81%D0%B5%D1%82%D1%8B) тайлсетов, они показаны на оп-пике треда. Остальные устарели.
 
 #### А звук, музон? 
-Саундпаки:
-* [ChestHole](http://chezzo.com/cdda/ChestHoleSoundSet.zip) — для последних эксперименталок, копируется в data\sound папкой целиком и подключается в настройках
-* [2ch soundpack](https://drive.google.com/open?id=18Lu9Dz3I_Xc4HZimH6F0wPs6jBIlbuiO) — саундпак от местного анона
-* [Catasounds](http://chezzo.com/cdda/catasounds.zip) — для стабилки и не последних эксперименталок. Его просто скопировать в data\sound с заменой файлов
+[Тут](https://pastebin.com/vK5xD20y)
