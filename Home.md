@@ -86,5 +86,5 @@
 #### А звук, музон? 
 Саундпаки:
 * [ChestHole](http://chezzo.com/cdda/ChestHoleSoundSet.zip) — для последних эксперименталок, копируется в data\sound папкой целиком и подключается в настройках
-* [2ch soundpack](https://drive.google.com/open?id=18Lu9Dz3I_Xc4HZimH6F0wPs6jBIlbuiO) — саундпак от местного анона
+* [2ch soundpack](https://drive.google.com/drive/folders/1rBW7kuJIonKOTSB4FPaF3WOfuKqP7D60) — саундпак от местного анона
 * [Catasounds](http://chezzo.com/cdda/catasounds.zip) — для стабилки и не последних эксперименталок. Его просто скопировать в data\sound с заменой файлов
