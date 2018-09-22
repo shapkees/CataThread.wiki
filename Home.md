@@ -14,7 +14,7 @@
 * [Тема на офф форуме, с ссылками на все более или менее поддерживаемые моды](https://discourse.cataclysmdda.org/c/game-talk/the-lab)
 
 # Ссылки треда:
-* Сохраненные [треды](https://yadi.sk/d/GdQYFjkx3JkJUh) 2.33 Гб
+* Сохраненные [треды](https://yadi.sk/d/GdQYFjkx3JkJUh) 4 Гб+
 * Группа каты во [втентаклях](https://vk.com/evac_shelter) - на случай если тред утонул/долго не отвечают в треде
 * Конфа в [телеге](http://t.me/catadda/)
 
