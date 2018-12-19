@@ -29,6 +29,8 @@
 
 Рекомендую использовать [лаунчер](https://github.com/remyroy/CDDA-Game-Launcher/releases). Сам скачает последний билд, сделает бекап версии, накатит музон моды и т.д. --- Последняя версия лаунчера при попытке запуска каты вылетает. Но при при этом весь остальной функционал лаунчера работает. Кату приходится запускать ручками кликом по exe каты...
 
+[Альтернативный](https://github.com/theanonym/cataclysm-launcher) лаунчер (консольный, кроссплатформенный).
+
 NEW! Коркор сборка из множества модов от шапкоеба: https://yadi.sk/d/tLocUIpbC4oYcw
 
 Отдельные версии для мобильных устройств: [Android](https://play.google.com/store/apps/details?id=com.MichaelDavies.CataclysmDDA&hl=ru), [iOS](https://itunes.apple.com/us/app/cataclysm-dark-days-ahead/id1017236109?mt=8).
