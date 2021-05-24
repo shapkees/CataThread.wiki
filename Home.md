@@ -1,4 +1,4 @@
-**Сataclysm DDA** — это уникальная игра-песочница в жанре симулятора выживания с элементами рогалика, включающая в себя нестандартный сеттинг, полностью открытый мир, широкие системы крафта, строительства и конструирования автомобилей.
+**Сataclysm BN** — это уникальная игра-песочница в жанре симулятора выживания с элементами рогалика, включающая в себя нестандартный сеттинг, полностью открытый мир, широкие системы крафта, строительства и конструирования автомобилей.
 
 **ВСЕ ИМЕЮЩИЕСЯ СТРАНИЦЫ ДОСТУПНЫ СПРАВА, В БЛОКЕ "PAGES" ————>**
 
@@ -7,7 +7,7 @@
 * [Официальный форум](https://discourse.cataclysmdda.org/)
 * [Английская вики](http://cddawiki.chezzo.com/cdda_wiki/index.php?title=Main_Page)
 * [Списки предметов](http://cdda-trunk.chezzo.com/) и их описания,рецепты крафта (англ.)
-* [Гитхаб](https://github.com/CleverRaven/Cataclysm-DDA) Катаклизма, баги и предложения следует писать в [Issues](https://github.com/CleverRaven/Cataclysm-DDA/issues)
+* [Гитхаб](https://github.com/cataclysmbnteam/Cataclysm-BN) Катаклизма, баги и предложения следует писать в [Issues](https://github.com/CleverRaven/Cataclysm-BN/issues)
 * [Чейнджлоги](http://ci.narc.ro/job/Cataclysm-Matrix/changes) на английском
 * [Онлайн каталог всех вещей в кате](http://cdda-trunk.estilofusion.com/)
 * [Лор по игре на русском (спойлеры)](https://github.com/shapkees/CataThread/wiki/3.-%D0%9B%D0%BE%D1%80-%D0%B8%D0%B3%D1%80%D1%8B)
